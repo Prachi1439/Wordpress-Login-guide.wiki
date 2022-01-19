@@ -24,4 +24,6 @@ To begin blogging you will require
 
 ## Set up an account
 
+Step 1 : To set up an account go to [wordpress](https://wordpress.com/)
+
 
