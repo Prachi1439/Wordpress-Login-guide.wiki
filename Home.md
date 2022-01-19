@@ -56,13 +56,13 @@ Step 6 : You can enter any domain name you like for your blog. Alternatively wor
 
 Step 7 : After choosing a domain name, you will be prompted to select any of the following plan. 
 
-![Plan](https://github.com/Prachi1439/Wordpress-Login-guide/blob/main/wp5.png)
+
 
 Step 8 : Since you are a beginner, it is advisable to choose Personal plan. You can always add more features once you become experianced. However you can simply click on _**Start with a freesite**_ to create a freesite.
 
 Step 9 : Congretulation! your free site with domain name is created. 
 
-![Homepage](https://github.com/Prachi1439/Wordpress-Login-guide/blob/main/wp6.png)
+
 
 
 
