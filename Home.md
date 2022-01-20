@@ -104,7 +104,7 @@ Home page is created and now it is time to add few more pages.
 
 ## Launch website
 
-**Step 15** : After creating your _masterpeice_ and giving it final touches you are ready yo launch your website. 
+**Step 15** : After creating your _masterpeice_ and giving it final touches you are ready to launch your website. 
 
 To launch your website simply click on **Launch website** and you are ready to share your blog with the world. 
 
