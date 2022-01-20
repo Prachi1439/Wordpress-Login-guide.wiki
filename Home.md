@@ -54,17 +54,61 @@ Step 5 : Once you create an account , you will be asked to enter the domain name
 
 Step 6 : You can enter any domain name you like for your blog. Alternatively wordpress will also come up with few suggestions for you to choose from.
 
-
+![Domain](https://github.com/Prachi1439/Wordpress-Login-guide/blob/main/wpt1.png)
 
 Step 7 : After choosing a domain name, you will be prompted to select any of the following plan. 
 
-
+![Plan](https://github.com/Prachi1439/Wordpress-Login-guide/blob/main/wpt2.png)
 
 Step 8 : Since you are a beginner, it is advisable to choose Personal plan. You can always add more features once you become experianced. However you can simply click on _**Start with a freesite**_ to create a freesite.
 
-Step 9 : Congretulation! your free site with domain name is created. 
+![Setup](https://github.com/Prachi1439/Wordpress-Login-guide/blob/main/wpt3.png)
 
+## Name a site
 
+**Congratulation! your free site with domain name is created. Now its time to give Name to your site. **
+
+![Site](https://github.com/Prachi1439/Wordpress-Login-guide/blob/main/wpt4.png)
+
+Step 9 : To give a name to your site goto **My Home**. **Click on Name your site**
+
+![Home](https://github.com/Prachi1439/Wordpress-Login-guide/blob/main/wpt5.png)
+
+Step 10 : You will be directed to this page. On this page you can enter **Logo, Site Name and Tagline**
+
+![mainpage](https://github.com/Prachi1439/Wordpress-Login-guide/blob/main/wpt6.png)
+
+To change the logo you can either upload it from existing or create a new logo as per your choice.
+
+![Logo](https://github.com/Prachi1439/Wordpress-Login-guide/blob/main/wpt7.png) 
+
+Step 11 : After adding all the details click on save changes
+
+![Page1](https://github.com/Prachi1439/Wordpress-Login-guide/blob/main/wpt8.png)
+
+## Add pages
+
+Home page is created and now it is time to add few more pages. 
+
+Step 12 : To add pages click on pages from the Left menu 
+
+![Addon](https://github.com/Prachi1439/Wordpress-Login-guide/blob/main/wpt12.png)
+
+Step 13 : Select the required theme for your page 
+
+![Theme](https://github.com/Prachi1439/Wordpress-Login-guide/blob/main/wpt13.png)
+
+Step 14 : Now its time to get creative by customizing the website as per your choice. 
+
+![Interface](https://github.com/Prachi1439/Wordpress-Login-guide/blob/main/wpt14.png)
+
+## Launch website
+
+Step 15 : After creating your _masterpeice_ and giving it final touches you are ready yo launch your website. 
+
+To launch your website simply click on **Launch website** and you are ready to share your blog with the world. 
+
+![Final](https://github.com/Prachi1439/Wordpress-Login-guide/blob/main/wpt15.png)
 
 
 
