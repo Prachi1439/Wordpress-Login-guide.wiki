@@ -2,6 +2,8 @@
 
 # Table of content
 
+### Back to Top
+
 1. [Getting Started](#Getting-Started)
 
 1. [Set up an account](#Set-up-an-account)
@@ -12,7 +14,9 @@
 
 1. [Launch website](#Launch-website)
 
-## Getting Started
+## Getting Started          
+
+[Back to Top](#Back-to-Top)
 
 Dear Bloggers, have lot to share with world but don't know where to beging with? Well do not worry. Here is a step by step guide on how to publish your first blog. 
 
@@ -22,7 +26,9 @@ To begin blogging you will require
 * An account with [wordpress](wordpress.com)
 * and finally a quality time to enter your thoughts
 
-## Let's begin
+## Let's begin      
+
+[Back to Top](#Back-to-Top)
 
 ## Set up an account
 
@@ -46,7 +52,9 @@ You will be directed to this page
 
 **Step 4** : Once you choose your desired user id, click on **Create your account**
 
-## Create website
+## Create website     
+
+[Back to Top](#Back-to-Top)
 
 **Step 5** : Once you create an account , you will be asked to enter the domain name. 
 
@@ -64,7 +72,9 @@ You will be directed to this page
 
 ![Setup](https://github.com/Prachi1439/Wordpress-Login-guide/blob/main/wpt3.png)
 
-## Name a site
+## Name a site     
+
+[Back to Top](#Back-to-Top)
 
 **Congratulation! your free site with domain name is created. Now its time to give Name to your site. **
 
@@ -86,7 +96,9 @@ To change the logo you can either upload it from existing or create a new logo a
 
 ![Page1](https://github.com/Prachi1439/Wordpress-Login-guide/blob/main/wpt8.png)
 
-## Add pages
+## Add pages     
+
+[Back to Top](#Back-to-Top)
 
 Home page is created and now it is time to add few more pages. 
 
@@ -102,7 +114,9 @@ Home page is created and now it is time to add few more pages.
 
 ![Interface](https://github.com/Prachi1439/Wordpress-Login-guide/blob/main/wpt14.png)
 
-## Launch website
+## Launch website    
+
+[Back to Top](#Back-to-Top)
 
 **Step 15** : After creating your _masterpeice_ and giving it final touches you are ready to launch your website. 
 
