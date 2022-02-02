@@ -2,7 +2,7 @@
 
 # Table of content
 
-### Back to Top
+### Start
 
 1. [Getting Started](#Getting-Started)
 
@@ -18,9 +18,9 @@
 
  
 
-[Back to Top](#Back-to-Top)
+[Back to Top](#Start)
 
-Dear Bloggers, have lot to share with world but don't know where to beging with? Well do not worry. Here is a step by step guide on how to publish your first blog. 
+Dear Bloggers, have a lot to share with world but don't know where to beging with? Well do not worry. Here is a step by step guide on how to publish your first blog. 
 
 To begin blogging you will require 
 
@@ -30,7 +30,7 @@ To begin blogging you will require
 
 ## Let's begin      
 
-[Back to Top](#Back-to-Top)
+[Back to Top](#Start)
 
 ## Set up an account
 
@@ -44,7 +44,7 @@ You will be directed to this page
 
 ![Login Page](https://github.com/Prachi1439/Wordpress-Login-guide/blob/main/wp2.png)
 
-**Step 3** : You can create your account using any of the following option
+**Step 3** : Create your account using any of the following option
 
 * Using **Google account** Or
 
@@ -52,17 +52,17 @@ You will be directed to this page
 
 * Enter your **Email id**, **desired username** and **password**
 
-**Step 4** : Once you choose your desired user id, click on **Create your account**
+**Step 4** : After choosing your desired user id, click on **Create your account**
 
 ## Create website     
 
-[Back to Top](#Back-to-Top)
+[Back to Top](#Start)
 
-**Step 5** : Once you create an account , you will be asked to enter the domain name. 
+**Step 5** : Create an account and enter the domain name. 
 
 ![Domain name](https://github.com/Prachi1439/Wordpress-Login-guide/blob/main/wp3.png)
 
-**Step 6** : You can enter any domain name you like for your blog. Alternatively wordpress will also come up with few suggestions for you to choose from.
+**Step 6** : Enter any domain name you like for your blog. Alternatively wordpress will also come up with few suggestions for you to choose from.
 
 ![Domain](https://github.com/Prachi1439/Wordpress-Login-guide/blob/main/wpt1.png)
 
@@ -70,13 +70,13 @@ You will be directed to this page
 
 ![Plan](https://github.com/Prachi1439/Wordpress-Login-guide/blob/main/wpt2.png)
 
-**Step 8** : Since you are a beginner, it is advisable to choose Personal plan. You can always add more features once you become experianced. However you can simply click on _**Start with a freesite**_ to create a freesite.
+**Step 8** : Choose Personal plan to begin with. You can always add more features once you become experianced. However you can simply click on _**Start with a freesite**_ to create a freesite.
 
 ![Setup](https://github.com/Prachi1439/Wordpress-Login-guide/blob/main/wpt3.png)
 
 ## Name a site     
 
-[Back to Top](#Back-to-Top)
+[Back to Top](#Start)
 
 **Congratulation! your free site with domain name is created. Now its time to give Name to your site. **
 
@@ -100,7 +100,7 @@ To change the logo you can either upload it from existing or create a new logo a
 
 ## Add pages     
 
-[Back to Top](#Back-to-Top)
+[Back to Top](#Start)
 
 Home page is created and now it is time to add few more pages. 
 
@@ -118,7 +118,7 @@ Home page is created and now it is time to add few more pages.
 
 ## Launch website    
 
-[Back to Top](#Back-to-Top)
+[Back to Top](#Start)
 
 **Step 15** : After creating your _masterpeice_ and giving it final touches you are ready to launch your website. 
 
