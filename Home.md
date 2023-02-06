@@ -24,7 +24,7 @@ Dear Bloggers, have a lot to share with world but don't know where to beging wit
 
 To begin blogging you will require 
 
-* A domian name
+* A domain name
 * An account with [wordpress](wordpress.com)
 * and finally a quality time to enter your thoughts
 
